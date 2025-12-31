@@ -1,0 +1,9 @@
+{
+  "name": "BoonSphere - Le Sanctuaire du Savoir",
+  "description": "Plateforme d'élite pour la préservation de la terminologie Ngiembɔɔn et la biosécurité porcine. Système de qualification royale et apprentissage immersif avec IA.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
